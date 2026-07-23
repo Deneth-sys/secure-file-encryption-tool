@@ -1,36 +1,113 @@
-# Secure File Encryption Tool
+# 🔐 Secure File Encryption Tool
 
-A clean desktop application for encrypting and decrypting files with a password.
+A secure desktop application built with **Python** and **CustomTkinter** that encrypts and decrypts files using **AES-256-GCM** encryption with **Scrypt** password-based key derivation.
 
-The application uses streaming AES-256-GCM encryption, Scrypt key derivation, authenticated metadata, safe temporary files, and a responsive CustomTkinter interface.
+---
 
-## Features
+## ✨ Features
 
-- Encrypt any file using AES-256-GCM
-- Derive encryption keys using Scrypt
-- Process files in chunks
-- Detect incorrect passwords
-- Detect modified or corrupted files
-- Store and restore the original filename
-- Prevent accidental overwriting
-- Keep the GUI responsive using threading
-- Test the backend using pytest
+- 🔒 Encrypt and decrypt files securely
+- 🔑 AES-256-GCM authenticated encryption
+- 🛡 Scrypt password-based key derivation
+- 📂 Supports multiple file types
+- 📄 Restores original filenames
+- ⚡ Fast and responsive GUI
+- 🚫 Detects incorrect passwords and corrupted files
+- 🧪 Includes automated tests
 
-## Project Structure
+---
+
+## 🛠 Technologies Used
+
+- 🐍 Python 3.12
+- 🎨 CustomTkinter
+- 🔐 Cryptography
+- 🧪 Pytest
+
+---
+
+## 📁 Project Structure
 
 ```text
 secure-file-encryption-tool/
+│
 ├── main.py
 ├── README.md
 ├── requirements.txt
-├── .gitignore
 ├── LICENSE
+├── .gitignore
+│
 ├── modules/
-│   ├── __init__.py
-│   ├── crypto_service.py
-│   └── file_utils.py
 ├── tests/
-│   ├── __init__.py
-│   └── test_crypto_service.py
 └── assets/
-    └── .gitkeep
+```
+
+---
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/secure-file-encryption-tool.git
+```
+
+Navigate into the project:
+
+```bash
+cd secure-file-encryption-tool
+```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python main.py
+```
+
+---
+
+## 🧪 Run Tests
+
+```bash
+python -m pytest -v
+```
+
+Expected output:
+
+```text
+8 passed
+```
+
+---
+
+## 📌 Repository
+
+**Repository Name**
+
+```text
+secure-file-encryption-tool
+```
+
+**Description**
+
+> A secure desktop application built with Python and CustomTkinter that encrypts and decrypts files using AES-256-GCM and Scrypt.
+
+---
+
+## 👨‍💻 Author
+
+**Denethra Perera**
+
+🛡 Aspiring Cybersecurity Professional
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.

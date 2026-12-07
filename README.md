@@ -101,14 +101,10 @@ This project started as a way to explore file encryption and password-based key 
 
 Along the way, I got to work with cryptographic libraries, desktop application development, error handling, and automated testing. It was a good opportunity to take what I'd been learning and put it into something practical.
 
-## Author
-
-**Denethra Perera**
-
-Aspiring Cybersecurity Professional
-
-[GitHub](https://github.com/Deneth-sys)
-
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+---
+
+**Built by [Deneth-sys](https://github.com/Deneth-sys)**

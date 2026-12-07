@@ -2,29 +2,33 @@
 
 A desktop application for encrypting and decrypting files using **AES-256-GCM** and **Scrypt**.
 
-Built with Python and CustomTkinter, the project combines strong encryption with a simple graphical interface, making file protection straightforward.
+Built with Python and CustomTkinter, the project brings file encryption and a straightforward graphical interface together in one place.
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CustomTkinter-GUI-2C2C2C?style=flat-square](https://img.shields.io/badge/CustomTkinter-GUI-2C2C2C?style=flat-square)" />   \<img src="[https://img.shields.io/badge/AES-256--GCM-008080?style=flat-square](https://img.shields.io/badge/AES-256--GCM-008080?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Scrypt-Key%20Derivation-6C63FF?style=flat-square](https://img.shields.io/badge/Scrypt-Key%20Derivation-6C63FF?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=flat-square&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=flat-square\&logo=pytest\&logoColor=white)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/CustomTkinter-GUI-2C2C2C?style=flat-square)
+![AES-256-GCM](https://img.shields.io/badge/AES-256--GCM-008080?style=flat-square)
+![Scrypt](https://img.shields.io/badge/Scrypt-Key%20Derivation-6C63FF?style=flat-square)
+![Pytest](https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 ## Features
 
-- **File Encryption & Decryption** — Securely encrypt and decrypt files.
+- **File Encryption & Decryption** — Encrypt and decrypt files securely.
 - **AES-256-GCM** — Authenticated encryption for file protection.
 - **Scrypt** — Password-based key derivation.
 - **Multiple File Types** — Supports different file formats.
 - **Filename Recovery** — Restores original filenames after decryption.
-- **Error Detection** — Handles incorrect passwords and corrupted files.
+- **Error Detection** — Detects incorrect passwords and corrupted files.
 - **Desktop Interface** — A clean and responsive graphical interface.
 - **Automated Testing** — Includes tests using Pytest.
 
 ## Tech Stack
 
-| Technology    | Purpose                       |
-| :------------ | :---------------------------- |
-| Python 3.12   | Core application              |
-| CustomTkinter | Graphical user interface      |
-| Cryptography  | Encryption and key derivation |
-| Pytest        | Automated testing             |
+| Technology | Purpose |
+|:---|:---|
+| Python 3.12 | Core application |
+| CustomTkinter | Graphical user interface |
+| Cryptography | Encryption and key derivation |
+| Pytest | Automated testing |
 
 ## Project Structure
 
@@ -44,7 +48,7 @@ secure-file-encryption-tool/
 
 ## Getting Started
 
-To run the application locally, follow these steps.
+Want to run the application locally? Follow these steps.
 
 ### Prerequisites
 
@@ -93,9 +97,9 @@ python -m pytest -v
 
 ## About the Project
 
-This project was built to explore practical file encryption and password-based key derivation using Python.
+This project started as a way to explore file encryption and password-based key derivation using Python.
 
-It provided an opportunity to work with cryptographic libraries, desktop application development, error handling, and automated testing while bringing everything together into one application.
+Along the way, I got to work with cryptographic libraries, desktop application development, error handling, and automated testing. It was a good opportunity to take what I'd been learning and put it into something practical.
 
 ## Author
 
@@ -103,7 +107,7 @@ It provided an opportunity to work with cryptographic libraries, desktop applica
 
 Aspiring Cybersecurity Professional
 
-- GitHub: [@Deneth-sys](https://github.com/Deneth-sys)
+[GitHub](https://github.com/Deneth-sys)
 
 ## License
 
